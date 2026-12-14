@@ -1,0 +1,7 @@
+﻿model,param,value,nll_train
+weibull_baseline,k (shape),0.9773435537871255,5309.498645380932
+weibull_baseline,"eta (scale, day)",7.279181815506748,
+weibull_ph_cov,k (shape),0.9791821026047915,5307.508187334233
+weibull_ph_cov,"eta (scale, day)",7.92838462248413,
+weibull_ph_cov,beta[turbulence_intensity],0.07818519404323887,
+weibull_ph_cov,beta[low_temp_exposure],-0.006559439934148491,

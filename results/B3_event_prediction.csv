@@ -1,0 +1,5 @@
+﻿model,auc_24h,n_pos,n_total
+weibull_baseline,0.5,348,1391
+weibull_ph_cov,0.5844463913776573,348,1391
+weibull_baseline_cindex,0.5,,348
+weibull_ph_cov_cindex,0.48207790050660243,,348

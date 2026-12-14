@@ -1,0 +1,7 @@
+dataset,n,unstable,unstable_pct
+ieee118_sim,1200,627,0.5225
+ieee118_sim_ext,6500,3219,0.4952
+ieee39_sim,2400,1352,0.5633
+ieee39_sim_ext,6500,3525,0.5423
+ne39,3120,601,0.1926
+pf39,12852,5392,0.4195

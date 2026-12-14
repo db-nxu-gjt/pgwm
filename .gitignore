@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Experiment artifacts (results CSV are committed; large intermediates are not)
+data/
+!data/README.md
+*.npz
+*.ckpt
+*.pkl
+*.pathref
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

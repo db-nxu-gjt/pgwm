@@ -1,0 +1,30 @@
+numpy>=2.0
+pandas>=2.2
+scipy>=1.14
+scikit-learn>=1.5
+matplotlib>=3.9
+openpyxl>=3.1
+pyarrow>=18
+pytest>=8
+requests>=2.32
+pyyaml>=6.0
+networkx>=3.3
+
+# lakehouse (read-only Iceberg/Nessie access)
+pyiceberg[s3fs]>=0.9
+s3fs>=2024.6
+
+# power-system simulation
+andes>=1.9
+grid2op>=1.10
+
+# deep learning
+torch>=2.4
+
+# time-series foundation models
+chronos-forecasting>=1.5
+timesfm>=3.0
+
+# ERA5 covariates (A2)
+xarray>=2024.6
+netCDF4>=1.7
